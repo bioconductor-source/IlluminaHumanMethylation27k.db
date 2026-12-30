@@ -1,0 +1,8 @@
+{
+  "filename": "IlluminaHumanMethylation27k.db_1.4.8.tar.gz",
+  "maintainer": "Tim Triche, Jr. <tim.triche@gmail.com>",
+  "package": "IlluminaHumanMethylation27k.db",
+  "source_ver": "src/contrib/IlluminaHumanMethylation27k.db_1.4.8.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/IlluminaHumanMethylation27k.db_1.4.8.tar.gz",
+  "version": "1.4.8"
+}
